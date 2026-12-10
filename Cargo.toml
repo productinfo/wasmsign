@@ -13,8 +13,8 @@ include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 [dependencies]
 byteorder = "1"
 clap = "2"
-ed25519-compact = "1.0.0"
+ed25519-compact = "1.0.16"
 anyhow = "1"
 thiserror = "1"
-hmac-sha512 = "1.0.0"
+hmac-sha512 = "1.1.13"
 parity-wasm = "0.42.2"
