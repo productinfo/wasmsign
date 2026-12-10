@@ -8,6 +8,7 @@ license-file = "LICENSE"
 homepage = "https://github.com/jedisct1/wasmsign"
 repository = "https://github.com/jedisct1/wasmsign.git"
 documentation = "https://github.com/jedisct1/wasmsign/blob/master/README.md"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 byteorder = "1"
